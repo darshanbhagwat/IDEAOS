@@ -617,14 +617,14 @@ Return ONLY valid JSON.
 
 The JSON must contain exactly these fields:
 
-{
+{{
     "competitors": [
-        {
+        {{
             "name": "Competitor name",
             "evidence": [
                 "Specific evidence from the research"
             ]
-        }
+        }}
     ],
     "existing_features": [
         "Feature 1 found in the research",
@@ -645,7 +645,7 @@ The JSON must contain exactly these fields:
         "Practical recommendation 1",
         "Practical recommendation 2"
     ]
-}
+}}
 
 IMPORTANT:
 - "competitors" must always be an array of objects.
